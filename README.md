@@ -23,7 +23,7 @@ Currently pursuing an MS in Computer Science at Northeastern University (GPA: 4.
 
 ## 📄 Resume
 
-<a href="https://github.com/khushpatel2121/khushpatel2121/blob/main/Khush_Patel_Resume.pdf">
+<a href="https://github.com/khushpatel2121/Resume/blob/main/Khush_resume_master%20(5).pdf">
   <img src="https://img.shields.io/badge/Resume-View%20PDF-blue?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume"/>
 </a>
 
