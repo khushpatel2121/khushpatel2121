@@ -15,7 +15,7 @@
 
 ## About Me
 
-I build AI systems — LLM fine-tuning pipelines, agentic workflows, and retrieval systems that go beyond notebooks and into real deployments. My focus is on the full cycle: data discipline, model training, evaluation infrastructure, and production monitoring.
+I build production-grade AI systems — LLM fine-tuning pipelines, agentic workflows, and retrieval systems that go beyond notebooks and into real deployments. My focus is on the full cycle: data discipline, model training, evaluation infrastructure, and production monitoring.
 
 Currently pursuing an MS in Computer Science at Northeastern University (GPA: 4.0).
 
@@ -23,7 +23,7 @@ Currently pursuing an MS in Computer Science at Northeastern University (GPA: 4.
 
 ## 📄 Resume
 
-<a href="https://github.com/khushpatel2121/Resume/blob/main/Khush_resume_master%20(5).pdf">
+<a href="https://github.com/khushpatel2121/khushpatel2121/blob/main/Khush_Patel_Resume.pdf">
   <img src="https://img.shields.io/badge/Resume-View%20PDF-blue?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume"/>
 </a>
 
@@ -31,21 +31,21 @@ Currently pursuing an MS in Computer Science at Northeastern University (GPA: 4.
 
 ## 🚀 Featured Projects
 
-### [Legal Contract Analyzer](https://github.com/khushpatel2121)
+### [Legal Contract Analyzer](https://github.com/khushpatel2121/legal-contract-risk-analyzer/tree/main)
 **Python · QLoRA · Phi-3-mini · FastAPI · Docker · MLflow · W&B · Evidently AI**
 
 Clause detection and extraction system for legal contracts. Fine-tuned Phi-3-mini (3.8B params) via QLoRA (4-bit NF4) on 5,100+ CUAD examples across 25 clause categories. Built a data pipeline with contract-level splits and stratified oversampling to prevent leakage, and an evaluation framework using BERTScore, ROUGE-L, and an LLM-as-judge pipeline for faithfulness scoring. Deployed as a containerized FastAPI + Streamlit app with Evidently AI drift monitoring and W&B experiment tracking.
 
 ---
 
-### [Multi-Domain RAG with Intelligent Query Routing](https://github.com/khushpatel2121)
+### [Multi-Domain RAG with Intelligent Query Routing](https://github.com/khushpatel2121/Multi-Domain-Rag-)
 **Python · BERT · LangChain · LangGraph · FAISS · PyTorch**
 
 Multi-domain RAG system over 2.4M documents partitioned into 4 domain-specific FAISS vector databases. A BERT-based query classifier routes each query to either a single-domain or cross-domain index based on a confidence threshold — achieving 94.1% routing accuracy and 2.6× retrieval speedup (386ms → 147ms). Benchmarked three retrieval strategies with statistical significance testing (p < 0.001).
 
 ---
 
-### [Job Market Intelligence MCP Server](https://github.com/khushpatel2121)
+### [Job Market Intelligence MCP Server](https://github.com/khushpatel2121/Job_market_mcp)
 **Python · FastMCP · Groq API · SQLite · Pydantic**
 
 Model Context Protocol (MCP) server built with FastMCP exposing 4 structured agent tools — SQLite salary database, Groq LLM reasoning engine, DuckDuckGo search, and Wikipedia API — through typed schemas. Implements short-term, long-term, and episodic memory architectures across multi-turn agentic workflows with Pydantic-validated structured outputs.
