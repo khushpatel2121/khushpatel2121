@@ -1,8 +1,8 @@
 <h1 align="center">Khush Patel</h1>
 
 <p align="center">
-  <b>MS CS @ Northeastern University · LLM Fine-tuning · Agentic AI · RAG Systems · MLOps</b><br/>
-  <i>Available for internships: May – December 2026</i>
+  <b>MS CS @ Northeastern University · AI Agents · LLM Fine-tuning · RAG Systems · MLOps</b><br/>
+  <i>Open to Summer 2027 internships and new grad roles · Graduating December 2027</i>
 </p>
 
 <p align="center">
@@ -15,9 +15,9 @@
 
 ## About Me
 
-I build production-grade AI systems — LLM fine-tuning pipelines, agentic workflows, and retrieval systems that go beyond notebooks and into real deployments. My focus is on the full cycle: data discipline, model training, evaluation infrastructure, and production monitoring.
+I build AI systems that run in production: tools for AI agents, LLM fine-tuning pipelines, and retrieval systems. I care about the full cycle, from clean data and training to evaluation, deployment, and monitoring once a model is live.
 
-Currently pursuing an MS in Computer Science at Northeastern University (GPA: 4.0).
+I'm pursuing an MS in Computer Science at Northeastern University (GPA: 4.0), and I just finished a software engineering co-op at Roebling, an a16z-backed AI startup.
 
 ---
 
@@ -29,62 +29,65 @@ Currently pursuing an MS in Computer Science at Northeastern University (GPA: 4.
 
 ---
 
+## 💼 Experience
+
+**Software Engineer Co-op · Roebling** *(Aug 2026 – Dec 2026)*
+Built the tools a production AI agent uses to edit engineering models, and an MCP server that lets AI coding tools like Claude Code make those edits safely: each session works on its own copy, and every change is checked before it's saved. Worked with the process engineers who use the product to turn their requests into features, and owned a feature from user request to launch across the database, backend, and frontend.
+
+**AI Trainee Intern · Cloudoffis** *(Jan 2025 – Jun 2025)*
+Fine-tuned and deployed a FinBERT model that classifies bank documents, built an OCR extraction pipeline after benchmarking 5+ engines, and designed live monitoring for data and concept drift on 500+ documents a day, which caught an accuracy drop after deployment.
+
+**Machine Learning Intern · Fxis.ai** *(Jun 2024 – Oct 2024)*
+Built an end-to-end RAG pipeline generating 20+ articles an hour. Benchmarked vision-language models on financial chart questions and compared generative image architectures (U-Net, SRGAN, Pix2Pix).
+
+---
+
 ## 🚀 Featured Projects
 
 ### [Legal Contract Analyzer](https://github.com/khushpatel2121/legal-contract-risk-analyzer/tree/main)
 **Python · QLoRA · Phi-3-mini · FastAPI · Docker · MLflow · W&B · Evidently AI**
 
-Clause detection and extraction system for legal contracts. Fine-tuned Phi-3-mini (3.8B params) via QLoRA (4-bit NF4) on 5,100+ CUAD examples across 25 clause categories. Built a data pipeline with contract-level splits and stratified oversampling to prevent leakage, and an evaluation framework using BERTScore, ROUGE-L, and an LLM-as-judge pipeline for faithfulness scoring. Deployed as a containerized FastAPI + Streamlit app with Evidently AI drift monitoring and W&B experiment tracking.
+Finds and extracts 25 types of clauses in legal contracts. Fine-tuned Phi-3-mini (3.8B) with 4-bit QLoRA on 5,100+ CUAD examples, splitting data by contract so no test contract appears in training. Evaluated with BERTScore, ROUGE-L, and an LLM judge for faithfulness, beating the zero-shot baseline. Deployed as a FastAPI + Streamlit app in Docker with drift monitoring and experiment tracking.
 
 ---
 
-### [Multi-Domain RAG with Intelligent Query Routing](https://github.com/khushpatel2121/Multi-Domain-Rag-)
+### [Multi-Domain RAG with Query Routing](https://github.com/khushpatel2121/Multi-Domain-Rag-)
 **Python · BERT · LangChain · LangGraph · FAISS · PyTorch**
 
-Multi-domain RAG system over 2.4M documents partitioned into 4 domain-specific FAISS vector databases. A BERT-based query classifier routes each query to either a single-domain or cross-domain index based on a confidence threshold — achieving 94.1% routing accuracy and 2.6× retrieval speedup (386ms → 147ms). Benchmarked three retrieval strategies with statistical significance testing (p < 0.001).
+Search over 2.4M documents split across 4 FAISS indexes. A BERT classifier routes each query to the right index and skips the others when it's confident, reaching 94.1% routing accuracy and 2.6× faster retrieval (386ms → 147ms). Benchmarked three retrieval strategies with significance testing (p < 0.001).
 
 ---
 
 ### [Job Market Intelligence MCP Server](https://github.com/khushpatel2121/Job_market_mcp)
 **Python · FastMCP · Groq API · SQLite · Pydantic**
 
-Model Context Protocol (MCP) server built with FastMCP exposing 4 structured agent tools — SQLite salary database, Groq LLM reasoning engine, DuckDuckGo search, and Wikipedia API — through typed schemas. Implements short-term, long-term, and episodic memory architectures across multi-turn agentic workflows with Pydantic-validated structured outputs.
+An AI agent that answers job-market questions using 4 MCP tools: a salary database, an LLM analysis engine, web search, and Wikipedia. The AI agent loop is written from scratch (no LangChain) so independent tool calls run in parallel, with short-term, long-term, and episodic memory. Typed tool outputs make a failed tool return an error instead of a wrong answer.
 
 ---
 
-### [SpecXtract — Vendor Spec Sheet Extraction Pipeline](https://github.com/khushpatel2121/SpecXtract)
+### [SpecXtract: Vendor Spec Sheet Extraction](https://github.com/khushpatel2121/SpecXtract)
 **Python · camelot · pdfplumber · Tesseract · Groq API · Pydantic · FastAPI**
 
-Three-layer extraction pipeline for construction and electrical vendor PDFs. Layer 1 uses camelot and pdfplumber for exact table extraction. Layer 2 applies targeted regex patterns across 90+ label variants. Layer 3 uses Groq's llama-3.3-70b only for fields still missing — keeping the LLM as a precise fallback. Handles both text-native and scanned PDFs via a Tesseract OCR path. Every extracted value is tagged with its source layer for full auditability.
-
----
-
-## 💼 Experience
-
-**AI Trainee Intern · Cloudoffis** *(Jan 2025 – Jun 2025)*
-Built OCR benchmarking pipelines, audited production BERT classifiers, and designed a live monitoring system tracking data drift and concept drift on 500+ documents daily.
-
-**Machine Learning Intern · Fxis.ai** *(Jun 2024 – Oct 2024)*
-Built an end-to-end RAG-based pipeline generating 20+ outputs/hour. Evaluated VQA models and generative CV architectures (U-Net, SRGAN, Pix2Pix).
+Extracts specs from construction and electrical vendor PDFs in three layers: exact table parsing, then regex across 90+ label variants, then an LLM only for fields still missing. Handles scanned PDFs with Tesseract OCR, and tags every value with the layer that found it so each result can be audited.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**LLM & Agentic AI**
-`LangChain` `LangGraph` `LlamaIndex` `FastMCP` `MCP` `QLoRA` `PEFT` `FAISS` `ChromaDB` `Prompt Engineering` `Pydantic`
+**AI Agents & LLMs**
+`MCP` `FastMCP` `Tool Calling` `LangChain` `LangGraph` `RAG` `QLoRA` `PEFT` `FAISS` `ChromaDB` `Pydantic` `Claude API` `AWS Bedrock`
 
 **ML & Deep Learning**
 `PyTorch` `TensorFlow` `Scikit-learn` `Hugging Face Transformers` `Pandas` `NumPy` `OpenCV` `NLTK`
 
 **MLOps & Cloud**
-`MLflow` `Weights & Biases` `Evidently AI` `Docker` `Kubernetes` `AWS` `Git` `Linux`
+`MLflow` `Weights & Biases` `Evidently AI` `Docker` `Kubernetes` `Terraform` `GCP (Cloud Run)` `AWS` `GitHub Actions` `Git` `Linux`
 
 **Languages**
 `Python` `SQL` `JavaScript` `TypeScript` `Java` `C`
 
-**Web & APIs**
-`FastAPI` `Flask` `React` `Node.js` `MongoDB` `MySQL`
+**Web & Data**
+`FastAPI` `Flask` `React` `Next.js` `Node.js` `PostgreSQL` `MongoDB` `MySQL`
 
 ---
 
